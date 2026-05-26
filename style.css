@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*heading section */
+.greet-box{
+    text-align: center;
+    background-color: #eee;
+    padding: 10px;
+}
+/*color boxes section */
+.box-container{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 100px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    border: 1px solid gray;
+}
+/*input section */
+.input-box{
+    text-align: center;
+    height: 40px;
+}
+.name{
+    width: 220px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.btn{
+    width: 80px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: rgb(210, 210, 210);
+}
